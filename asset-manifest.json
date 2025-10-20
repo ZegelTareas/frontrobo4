@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/frontrobo4/static/css/main.d2e92d6d.css",
+    "main.js": "/frontrobo4/static/js/main.f00f3b87.js",
+    "static/js/317.dfb70295.chunk.js": "/frontrobo4/static/js/317.dfb70295.chunk.js",
+    "index.html": "/frontrobo4/index.html",
+    "main.d2e92d6d.css.map": "/frontrobo4/static/css/main.d2e92d6d.css.map",
+    "main.f00f3b87.js.map": "/frontrobo4/static/js/main.f00f3b87.js.map",
+    "317.dfb70295.chunk.js.map": "/frontrobo4/static/js/317.dfb70295.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d2e92d6d.css",
+    "static/js/main.f00f3b87.js"
+  ]
+}
